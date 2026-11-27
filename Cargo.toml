@@ -1,0 +1,15 @@
+[package]
+name = "ludo-launcher"
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.88"
+license = "GPL-3.0-only"
+description = "Launcher GNOME para instâncias Minecraft Java"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.10", features = ["v4_8"] }
+adw = { package = "libadwaita", version = "0.8", features = ["v1_5"] }
+anyhow = "1"
+serde_json = "1"
+tempfile = "3"
+zip = { version = "4", default-features = false, features = ["deflate"] }

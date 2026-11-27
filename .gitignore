@@ -1,0 +1,11 @@
+# Artefatos de build do Cargo
+/target/
+
+# Binário compilado
+/bin/
+
+# Arquivos de ambiente/IDE
+.env
+.idea/
+.vscode/
+*.swp
